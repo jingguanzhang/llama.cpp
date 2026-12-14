@@ -2,6 +2,11 @@ name: Build Unlimited-SVG Windows Vulkan
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - unlimited-svg-2048-view
+    paths:
+      - '.github/workflows/build-win-vulkan-usvg.yml'
 
 jobs:
   build-win-vulkan-x64:
